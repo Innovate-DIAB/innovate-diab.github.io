@@ -565,7 +565,7 @@
       "description": "A key-shaped keychain made for Fusering.",
       "type": "cad",
       "noModel": true,
-      "url": "https://cad.onshape.com/documents/9b10dc51f79d8c02aa4d9971/w/b2601014925e20abc79132e8/e/cee7d84eabaf419703b3fa49"
+      "url": "https://www.printables.com/model/1933103-key-shaped-keychain-fusering"
     },
     {
       "name": "optimus-prime-keychain",
@@ -588,6 +588,16 @@
       "type": "cad",
       "noModel": true,
       "url": "https://www.printables.com/model/1932288-gaming-controller-keychain"
+    },
+    {
+      "name": "mountain-range-keychain",
+      "title": "Mountain Range Keychain",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "type": "cad",
+      "noModel": true,
+      "description": "A snow-capped mountain range keychain with a ring, made as a souvenir of a range visited before.",
+      "url": "https://www.printables.com/model/1932688-mountain-range-key-chain"
     }
   ],
   "shadergator": [
@@ -623,6 +633,16 @@
       "description": "A shader mixing nature and roses.",
       "url": "https://github.com/Saigamer007pro/Neon-Bloom",
       "demo": "https://shadergator.hackclub.com/ships/59"
+    },
+    {
+      "name": "sunset-hour",
+      "title": "Sunset Hour",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "type": "code",
+      "description": "A sunset shader in blue, pink, purple, red, yellow and orange as the light gives way to darkness.",
+      "url": "https://github.com/alaapkundu-jpg/Sunset-Hour-Shadergator-Hack-Club",
+      "demo": "https://shadergator.hackclub.com/ships/83"
     }
   ],
   "folktale": [
@@ -647,6 +667,28 @@
       "description": "Escape the Print Farm: a Python text adventure with puzzles, 12 turns before the power cuts out and three endings.",
       "url": "https://github.com/AdityaJainDXB/Print-Farm-Folktale",
       "demo": "https://pyterm.hackclub.com/AdityaJainDXB/Print-Farm-Folktale"
+    },
+    {
+      "name": "last-stop",
+      "title": "Last Stop",
+      "author": "Weiyi Han",
+      "github": "weiyihan2015-maker",
+      "status": "pending",
+      "type": "game",
+      "description": "A Python text adventure: you wake up in a moving van, and your choices lead to one of three endings.",
+      "url": "https://github.com/weiyihan2015-maker/last-stop",
+      "demo": "https://pyterm.hackclub.com/weiyihan2015-maker/last-stop"
+    },
+    {
+      "name": "binary-dungeon",
+      "title": "Binary Dungeon",
+      "author": "Ansh Mittal",
+      "github": "AURAnsh",
+      "status": "pending",
+      "type": "game",
+      "description": "A text-based Python puzzle game that teaches converting between base-10 and binary, across two levels.",
+      "url": "https://github.com/AURAnsh/Binary-Dungeon",
+      "demo": "https://pyterm.hackclub.com/AURAnsh/Binary-Dungeon"
     }
   ]
 }
