@@ -20,6 +20,7 @@ body:
         - Fusering
         - ShaderGator
         - Folktale
+        - Sprig
     validations:
       required: true
   - type: textarea

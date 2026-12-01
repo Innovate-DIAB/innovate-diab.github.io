@@ -175,6 +175,7 @@ function innoBits() {
     people.set(key, e);
   }
   const hidden = new Set((config.leaderboardExclude || []).map((x) => x.toLowerCase()));
+  if (state.peek) for (const x of config.leaderboardPeek || []) hidden.delete(x.toLowerCase());
   return [...people.entries()].filter(([key]) => !hidden.has(key)).map(([, e]) => e).sort((x, y) => y.count - x.count || y.pending - x.pending || x.name.localeCompare(y.name));
 }
 
@@ -200,6 +201,22 @@ function innoBitsEl() {
           h("span", { class: "bits-count" + (e.count ? "" : " none"), text: `${e.count} InnoBit${e.count === 1 ? "" : "s"}` })));
     })));
 }
+
+// Holding the O key shows the people in config.leaderboardPeek; letting go hides them again.
+function setPeek(on) {
+  if (!config || Boolean(state.peek) === on) return;
+  state.peek = on;
+  const board = document.getElementById("innobits");
+  if (board) board.replaceWith(innoBitsEl());
+}
+window.addEventListener("keydown", (e) => {
+  if (e.key.toLowerCase() !== "o" || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.target.closest?.("input, textarea, select, [contenteditable]")) return;
+  setPeek(true);
+});
+window.addEventListener("keyup", (e) => { if (e.key.toLowerCase() === "o" || e.code === "KeyO") setPeek(false); });
+// If the window loses focus while O is held, the release is never reported.
+window.addEventListener("blur", () => setPeek(false));
 
 function howTo() {
   const siteRepo = config.club.siteRepo;

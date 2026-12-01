@@ -17,6 +17,9 @@
     "AdityaJainDXB",
     "Saigamer007pro"
   ],
+  "leaderboardPeek": [
+    "AdityaJainDXB"
+  ],
   "defaultMode": "auto",
   "allowedOwners": [],
   "sections": [
@@ -53,6 +56,13 @@
       "title": "Folktale",
       "description": "Games built in the Folktale workshop.",
       "topic": "diab-hc-folktale",
+      "mode": "manual"
+    },
+    {
+      "id": "sprig",
+      "title": "Sprig",
+      "description": "Games built in the Sprig workshop.",
+      "topic": "diab-hc-sprig",
       "mode": "manual"
     }
   ]

@@ -356,17 +356,6 @@
       "coins": 8
     },
     {
-      "name": "video-game-cookie-cutter",
-      "title": "Video Game Cookie Cutter",
-      "author": "Alaap Kundu",
-      "status": "approved",
-      "description": "A cookie cutter shaped like a video game controller, made by someone who enjoys playing video games.",
-      "type": "cad",
-      "stl": "assets/models/video-game-cookie-cutter-6b5fb692.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/video-game-cookie-cutter-6b5fb692.stl",
-      "coins": 12
-    },
-    {
       "name": "christmas-present",
       "title": "Christmas Present",
       "author": "Zayed Ahmad Alhammadi",
@@ -427,17 +416,6 @@
       "coins": 8
     },
     {
-      "name": "lightning-bolt-cookie-cutter",
-      "title": "Lightning Bolt Cookie Cutter",
-      "author": "Alaap Kundu",
-      "status": "approved",
-      "description": "A lightning bolt cookie cutter, for cookies shaped like lightning bolts.",
-      "type": "cad",
-      "stl": "assets/models/lightining-bolt-cookie-cutter-aa64cdd9.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/lightining-bolt-cookie-cutter-aa64cdd9.stl",
-      "coins": 12
-    },
-    {
       "name": "pac-man-cookie-cutter",
       "title": "Pac Man Cookie Cutter",
       "author": "Ansh Mittal",
@@ -448,17 +426,6 @@
       "type": "cad",
       "stl": "assets/models/orange-slice-cookie-cutter-a0cabf20.stl",
       "url": "https://github.com/hackclub/bakebuild/blob/main/projects/orange-slice-cookie-cutter-a0cabf20.stl"
-    },
-    {
-      "name": "flag-cookie-cutter",
-      "title": "Flag Cookie Cutter",
-      "author": "Alaap Kundu",
-      "status": "approved",
-      "description": "A triangle flag cookie cutter, a sign of accomplishment and victory.",
-      "type": "cad",
-      "stl": "assets/models/flag-cookie-cutter-d099cc4b.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/flag-cookie-cutter-d099cc4b.stl",
-      "coins": 12
     },
     {
       "name": "chess-king-cookie-cutter",
@@ -489,11 +456,12 @@
       "title": "Dinosaur Cookie Cutter",
       "author": "Aashray Mittal",
       "github": "TheChessLord1",
-      "status": "pending",
+      "status": "approved",
       "description": "A brachiosaurus cookie cutter, made out of an interest in dinosaurs.",
       "type": "cad",
       "stl": "assets/models/dinosaur-cookie-cutter-26360c9f.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/dinosaur-cookie-cutter-26360c9f.stl"
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/dinosaur-cookie-cutter-26360c9f.stl",
+      "coins": 8
     }
   ],
   "vibes": [
@@ -662,22 +630,12 @@
       "title": "Print Farm",
       "author": "Aditya Jain",
       "github": "AdityaJainDXB",
-      "status": "pending",
+      "status": "approved",
       "type": "game",
       "description": "Escape the Print Farm: a Python text adventure with puzzles, 12 turns before the power cuts out and three endings.",
       "url": "https://github.com/AdityaJainDXB/Print-Farm-Folktale",
-      "demo": "https://pyterm.hackclub.com/AdityaJainDXB/Print-Farm-Folktale"
-    },
-    {
-      "name": "last-stop",
-      "title": "Last Stop",
-      "author": "Weiyi Han",
-      "github": "weiyihan2015-maker",
-      "status": "pending",
-      "type": "game",
-      "description": "A Python text adventure: you wake up in a moving van, and your choices lead to one of three endings.",
-      "url": "https://github.com/weiyihan2015-maker/last-stop",
-      "demo": "https://pyterm.hackclub.com/weiyihan2015-maker/last-stop"
+      "demo": "https://pyterm.hackclub.com/AdityaJainDXB/Print-Farm-Folktale",
+      "coins": 17
     },
     {
       "name": "binary-dungeon",
@@ -689,6 +647,18 @@
       "description": "A text-based Python puzzle game that teaches converting between base-10 and binary, across two levels.",
       "url": "https://github.com/AURAnsh/Binary-Dungeon",
       "demo": "https://pyterm.hackclub.com/AURAnsh/Binary-Dungeon"
+    }
+  ],
+  "sprig": [
+    {
+      "name": "flighty",
+      "title": "Flighty",
+      "author": "Aditya Jain",
+      "github": "AdityaJainDXB",
+      "status": "pending",
+      "type": "game",
+      "description": "A prototype game where you fly an airplane, avoid clouds and collect coins.",
+      "url": "https://github.com/AdityaJainDXB/sprig/tree/Automated-PR-1795886523753"
     }
   ]
 }
