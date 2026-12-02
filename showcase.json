@@ -467,11 +467,63 @@
       "name": "christmas-tree-cookie-cutter-2",
       "title": "Christmas Tree Cookie Cutter",
       "author": "Maiia Buzenius",
-      "status": "pending",
+      "status": "approved",
       "description": "A Christmas tree cookie cutter inspired by the holiday season.",
       "type": "cad",
       "stl": "assets/models/christmas-tree-cookie-cutter-ff807bf7.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/christmas-tree-cookie-cutter-ff807bf7.stl"
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/christmas-tree-cookie-cutter-ff807bf7.stl",
+      "coins": 12
+    },
+    {
+      "name": "butterfly-cookie-cutter",
+      "title": "Butterfly Cookie Cutter",
+      "author": "Maiia Buzenius",
+      "status": "approved",
+      "coins": 12,
+      "description": "A butterfly cookie cutter, as butterflies are beautiful and symbolise creativity.",
+      "type": "cad",
+      "stl": "assets/models/butterfly-cookie-cutter-c43900ef.stl",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/butterfly-cookie-cutter-c43900ef.stl"
+    },
+    {
+      "name": "duck-cookie-cutter",
+      "title": "Duck Cookie Cutter",
+      "author": "Maiia Buzenius",
+      "status": "pending",
+      "description": "A cookie cutter inspired by a yellow rubber duck.",
+      "type": "cad",
+      "stl": "assets/models/duck-cookie-cutter-179c2bf9.stl",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/duck-cookie-cutter-179c2bf9.stl"
+    },
+    {
+      "name": "flag-cookie-cutter-v2",
+      "title": "Flag Cookie Cutter (resubmitted)",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "description": "A flag cookie cutter representing achievement and victory.",
+      "type": "cad",
+      "stl": "assets/models/flag-cookie-cutter-7c4ae7d5.stl",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/flag-cookie-cutter-7c4ae7d5.stl"
+    },
+    {
+      "name": "lightning-bolt-cookie-cutter-v2",
+      "title": "Lightning Bolt Cookie Cutter (resubmitted)",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "description": "A lightning bolt cookie cutter.",
+      "type": "cad",
+      "stl": "assets/models/lightning-bolt-cookie-cutter-2847083e.stl",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/lightning-bolt-cookie-cutter-2847083e.stl"
+    },
+    {
+      "name": "video-game-cookie-cutter-v2",
+      "title": "Video Game Cookie Cutter (resubmitted)",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "description": "A video game controller cookie cutter.",
+      "type": "cad",
+      "stl": "assets/models/video-game-cookie-cutter-e7aa01c7.stl",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/video-game-cookie-cutter-e7aa01c7.stl"
     }
   ],
   "vibes": [
@@ -528,33 +580,36 @@
       "title": "Innovate Keychain",
       "author": "Aditya Jain",
       "github": "AdityaJainDXB",
-      "status": "pending",
+      "status": "approved",
       "description": "An Innovate @ DIAB keychain, designed in Fusion for the Fusering program.",
       "type": "cad",
       "url": "https://www.printables.com/model/1927660-innovate-keychain",
-      "stl": "assets/models/innovate-keychain.stl"
+      "stl": "assets/models/innovate-keychain.stl",
+      "coins": 8
     },
     {
       "name": "ansh-fusering",
       "title": "<ANSH/> Fusering",
       "author": "Ansh Mittal",
       "github": "AURAnsh",
-      "status": "pending",
+      "status": "approved",
       "description": "A fusering with a name between HTML-style brackets, reflecting on hobbies.",
       "type": "cad",
       "noModel": true,
-      "url": "https://www.printables.com/model/1930347-ansh-fusering"
+      "url": "https://www.printables.com/model/1930347-ansh-fusering",
+      "coins": 8
     },
     {
       "name": "key-keychain-fusering",
       "title": "Key Shaped Keychain Fusering",
       "author": "Aashvi Jain",
       "github": "aashviJ10",
-      "status": "pending",
+      "status": "approved",
       "description": "A key-shaped keychain made for Fusering.",
       "type": "cad",
       "noModel": true,
-      "url": "https://www.printables.com/model/1933103-key-shaped-keychain-fusering"
+      "url": "https://www.printables.com/model/1933103-key-shaped-keychain-fusering",
+      "coins": 8
     },
     {
       "name": "optimus-prime-keychain",
@@ -572,21 +627,12 @@
       "title": "Gaming Controller Keychain",
       "author": "Salvador Lopes",
       "github": "SalFluX99",
-      "status": "pending",
+      "status": "approved",
       "description": "A keychain shaped like a gaming controller.",
       "type": "cad",
       "noModel": true,
-      "url": "https://www.printables.com/model/1932288-gaming-controller-keychain"
-    },
-    {
-      "name": "mountain-range-keychain",
-      "title": "Mountain Range Keychain",
-      "author": "Alaap Kundu",
-      "status": "pending",
-      "type": "cad",
-      "noModel": true,
-      "description": "A snow-capped mountain range keychain with a ring, made as a souvenir of a range visited before.",
-      "url": "https://www.printables.com/model/1932688-mountain-range-key-chain"
+      "url": "https://www.printables.com/model/1932288-gaming-controller-keychain",
+      "coins": 8
     }
   ],
   "shadergator": [
