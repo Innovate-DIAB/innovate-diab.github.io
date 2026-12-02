@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order history | Hack Club @ DIAB</title>
+  <meta name="description" content="Orders our club placed on the Hack Club portal, and why we print our cookie cutters and Fusering keychains ourselves.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="https://unpkg.com/@hackclub/theme@2.0.0/dist/hackclub.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .orders { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; max-width: 760px; }
+    .orders li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+    .orders .what { display: flex; flex-direction: column; gap: 2px; }
+    .orders .what strong { font-size: 1.05rem; }
+    .orders .what span { color: var(--muted); font-size: .9rem; }
+    .orders .right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .orders .coins { font-weight: 700; color: #b58500; white-space: nowrap; }
+    .why { max-width: 720px; }
+    .why p { color: var(--muted); }
+    .why h2, .history h2 { margin: 0 0 8px; font-size: 1.7rem; }
+    .history, .why { padding: 28px 0 8px; }
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="wrap">
+    <h1>Order <span>history</span></h1>
+    <p>Orders our club placed on the Hack Club portal.</p>
+    <div class="hero-actions">
+      <a class="btn ghost" href="./">Back to the gallery</a>
+    </div>
+  </div></header>
+
+  <main class="wrap">
+    <section class="history">
+      <h2>Orders</h2>
+      <ol class="orders">
+        <li>
+          <div class="what"><strong>3D Printing Filament</strong><span>Placed Dec 2, 2026</span></div>
+          <div class="right"><span class="coins">90 coins</span><span class="badge">Approved, awaiting fulfillment</span></div>
+        </li>
+        <li>
+          <div class="what"><strong>3D Printing Filament</strong><span>Placed Dec 2, 2026</span></div>
+          <div class="right"><span class="coins">90 coins</span><span class="badge">Approved, awaiting fulfillment</span></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="why">
+      <h2>Why filament?</h2>
+      <p><strong>Cookie cutters.</strong> Shipping the finished cookie cutters from Hack Club to us would have run into customs problems. It works better for us to print them ourselves, so we ordered filament on the portal.</p>
+      <p><strong>Fusering.</strong> The same goes for the Fusering keychains. We print our own with a self-printing setup instead of waiting on a shipment from Hack Club.</p>
+    </section>
+  </main>
+</body>
+</html>
