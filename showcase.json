@@ -489,41 +489,45 @@
       "name": "duck-cookie-cutter",
       "title": "Duck Cookie Cutter",
       "author": "Maiia Buzenius",
-      "status": "pending",
+      "status": "approved",
       "description": "A cookie cutter inspired by a yellow rubber duck.",
       "type": "cad",
       "stl": "assets/models/duck-cookie-cutter-179c2bf9.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/duck-cookie-cutter-179c2bf9.stl"
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/duck-cookie-cutter-179c2bf9.stl",
+      "coins": 8
     },
     {
       "name": "flag-cookie-cutter-v2",
       "title": "Flag Cookie Cutter (resubmitted)",
       "author": "Alaap Kundu",
-      "status": "pending",
+      "status": "approved",
       "description": "A flag cookie cutter representing achievement and victory.",
       "type": "cad",
       "stl": "assets/models/flag-cookie-cutter-7c4ae7d5.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/flag-cookie-cutter-7c4ae7d5.stl"
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/flag-cookie-cutter-7c4ae7d5.stl",
+      "coins": 8
     },
     {
       "name": "lightning-bolt-cookie-cutter-v2",
       "title": "Lightning Bolt Cookie Cutter (resubmitted)",
       "author": "Alaap Kundu",
-      "status": "pending",
+      "status": "approved",
       "description": "A lightning bolt cookie cutter.",
       "type": "cad",
       "stl": "assets/models/lightning-bolt-cookie-cutter-2847083e.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/lightning-bolt-cookie-cutter-2847083e.stl"
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/lightning-bolt-cookie-cutter-2847083e.stl",
+      "coins": 8
     },
     {
       "name": "video-game-cookie-cutter-v2",
       "title": "Video Game Cookie Cutter (resubmitted)",
       "author": "Alaap Kundu",
-      "status": "pending",
+      "status": "approved",
       "description": "A video game controller cookie cutter.",
       "type": "cad",
       "stl": "assets/models/video-game-cookie-cutter-e7aa01c7.stl",
-      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/video-game-cookie-cutter-e7aa01c7.stl"
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/video-game-cookie-cutter-e7aa01c7.stl",
+      "coins": 8
     }
   ],
   "vibes": [
@@ -644,8 +648,8 @@
       "status": "pending",
       "type": "code",
       "description": "A shader of a bouncy ball travelling across the screen.",
-      "url": "https://github.com/cobalt-makes-games/Bouncy-Ball",
-      "demo": "https://shadergator.hackclub.com/ships/65"
+      "url": "https://github.com/cobalt-makes-games/Infinite-Bouncy-Balls",
+      "demo": "https://shadergator.hackclub.com/ships/95"
     },
     {
       "name": "jelly-gator",
@@ -686,11 +690,12 @@
       "title": "NumberDungeon",
       "author": "Saikrish Elangovan",
       "github": "Saigamer007pro",
-      "status": "pending",
+      "status": "approved",
       "type": "game",
       "description": "A castle game where you have 7 guesses to pick the right number from 1 to 100 and be freed.",
       "url": "https://github.com/AURAnsh/NumberDungeon",
-      "demo": "https://pyterm.hackclub.com/AURAnsh/NumberDungeon"
+      "demo": "https://pyterm.hackclub.com/AURAnsh/NumberDungeon",
+      "coins": 57
     },
     {
       "name": "print-farm",
