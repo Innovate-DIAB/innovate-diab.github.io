@@ -543,6 +543,18 @@
       "github": "seriouZly615"
     },
     {
+      "name": "bridge",
+      "title": "Bridge - Your own companion",
+      "author": "Aashvi Jain",
+      "github": "aashviJ10",
+      "status": "approved",
+      "coins": 18,
+      "type": "website",
+      "description": "A companion website built in the Vibes workshop.",
+      "url": "https://github.com/aashviJ10/Bridge",
+      "demo": "https://aashvij10.github.io/Bridge/bridge.html"
+    },
+    {
       "name": "aero-nova",
       "title": "Aero Nova",
       "author": "Aditya Jain",
@@ -568,7 +580,7 @@
     },
     {
       "name": "study-nest",
-      "title": "Study Nest",
+      "title": "Website for student study tips",
       "author": "Alaap Kundu",
       "status": "approved",
       "coins": 14,
@@ -641,47 +653,61 @@
   ],
   "shadergator": [
     {
+      "name": "rapid-spikes",
+      "title": "Rapid Spikes",
+      "author": "Aashvi Jain",
+      "github": "aashviJ10",
+      "status": "pending",
+      "type": "code",
+      "description": "A blue and green spiked shader that moves really fast.",
+      "demo": "https://shadergator.hackclub.com/editor/dEdxmWtOvV"
+    },
+    {
       "name": "wave-simulation",
       "title": "Wave Simulation",
       "author": "Ansh Mittal",
       "github": "AURAnsh",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "A shader of a bouncy ball travelling across the screen.",
       "url": "https://github.com/cobalt-makes-games/Infinite-Bouncy-Balls",
-      "demo": "https://shadergator.hackclub.com/ships/95"
+      "demo": "https://shadergator.hackclub.com/ships/95",
+      "coins": 10
     },
     {
       "name": "jelly-gator",
       "title": "Jelly Gator",
       "author": "Aditya Jain",
       "github": "AdityaJainDXB",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "An ocean aurora shader in teal and blue.",
       "url": "https://github.com/AdityaJainDXB/Jelly-Gator",
-      "demo": "https://shadergator.hackclub.com/ships/58"
+      "demo": "https://shadergator.hackclub.com/ships/58",
+      "coins": 2
     },
     {
       "name": "nature",
       "title": "Nature",
       "author": "Saikrish Elangovan",
       "github": "Saigamer007pro",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "A shader mixing nature and roses.",
       "url": "https://github.com/Saigamer007pro/Neon-Bloom",
-      "demo": "https://shadergator.hackclub.com/ships/59"
+      "demo": "https://shadergator.hackclub.com/ships/59",
+      "coins": 4
     },
     {
       "name": "sunset-hour",
       "title": "Sunset Hour",
       "author": "Alaap Kundu",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "A sunset shader in blue, pink, purple, red, yellow and orange as the light gives way to darkness.",
       "url": "https://github.com/alaapkundu-jpg/Sunset-Hour-Shadergator-Hack-Club",
-      "demo": "https://shadergator.hackclub.com/ships/83"
+      "demo": "https://shadergator.hackclub.com/ships/83",
+      "coins": 6
     }
   ],
   "folktale": [
@@ -735,16 +761,6 @@
   ],
   "sprig": [
     {
-      "name": "flighty",
-      "title": "Flighty",
-      "author": "Aditya Jain",
-      "github": "AdityaJainDXB",
-      "status": "pending",
-      "type": "game",
-      "description": "A prototype game where you fly an airplane, avoid clouds and collect coins.",
-      "url": "https://github.com/AdityaJainDXB/sprig/tree/Automated-PR-1795886523753"
-    },
-    {
       "name": "aseprig",
       "title": "Aseprig",
       "author": "Ansh Mittal",
@@ -754,6 +770,65 @@
       "description": "A pixel art editor on an 8x8 grid with 15 colours, plus eraser and eyedropper tools.",
       "url": "https://github.com/AURAnsh/Aseprig",
       "demo": "https://sprig.hackclub.com/share/h8RvpbNN5vL0J2E3fyCJ"
+    }
+  ],
+  "bobadrops": [
+    {
+      "name": "cereal-v-soup",
+      "title": "Cereal vs. Soup: The Trial",
+      "author": "Aditya Jain",
+      "github": "AdityaJainDXB",
+      "status": "approved",
+      "coins": 15,
+      "type": "website",
+      "description": "A courtroom-style website that puts the cereal vs. soup debate on trial.",
+      "url": "https://github.com/AdityaJainDXB/Cereal-v-soup",
+      "demo": "https://adityajaindxb.github.io/Cereal-v-soup/"
+    },
+    {
+      "name": "justonestep",
+      "title": "JustOneStep",
+      "author": "Aashvi Jain",
+      "github": "aashviJ10",
+      "status": "pending",
+      "type": "website",
+      "description": "An HTML website that helps people fight procrastination.",
+      "url": "https://github.com/aashviJ10/JustOneStep",
+      "demo": "https://aashvij10.github.io/JustOneStep/"
+    }
+  ],
+  "playground": [
+    {
+      "name": "boxbox",
+      "title": "BoxBox",
+      "author": "Aditya Jain",
+      "github": "AdityaJainDXB",
+      "status": "pending",
+      "type": "code",
+      "description": "A tiny F1 car that lives on your desktop, drives along your Dock, makes pit stops and gets radio calls from its race engineer.",
+      "url": "https://github.com/AdityaJainDXB/boxbox",
+      "demo": "https://airman380.itch.io/boxbox"
+    },
+    {
+      "name": "desktop-billionaire",
+      "title": "Desktop Billionaire",
+      "author": "Ansh Mittal",
+      "github": "AURAnsh",
+      "status": "pending",
+      "type": "code",
+      "description": "A morally questionable rich guy who walks around your desktop, survives falls with a balloon and hands out dubious business advice.",
+      "url": "https://github.com/cobalt-makes-games/Desktop-Billionaire",
+      "demo": "https://cobalt-dev.itch.io/desktop-billionaire"
+    },
+    {
+      "name": "kies",
+      "title": "Kies",
+      "author": "Saikrish Elangovan",
+      "github": "Saigamer007pro",
+      "status": "pending",
+      "type": "code",
+      "description": "A desktop pet you can swing around whenever you're bored.",
+      "url": "https://github.com/AURAnsh/Desktop-Kies"
     }
   ]
 }

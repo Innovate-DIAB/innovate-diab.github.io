@@ -21,6 +21,8 @@ body:
         - ShaderGator
         - Folktale
         - Sprig
+        - Boba Drops
+        - Playground
     validations:
       required: true
   - type: textarea

@@ -65,6 +65,20 @@
       "description": "Games built in the Sprig workshop.",
       "topic": "diab-hc-sprig",
       "mode": "manual"
+    },
+    {
+      "id": "bobadrops",
+      "title": "Boba Drops",
+      "description": "Websites built in the Boba Drops workshop.",
+      "topic": "diab-hc-bobadrops",
+      "mode": "manual"
+    },
+    {
+      "id": "playground",
+      "title": "Playground",
+      "description": "Desktop pets and toys built in the Playground workshop.",
+      "topic": "diab-hc-playground",
+      "mode": "manual"
     }
   ]
 }
