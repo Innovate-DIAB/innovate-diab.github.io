@@ -79,6 +79,13 @@
       "description": "Desktop pets and toys built in the Playground workshop.",
       "topic": "diab-hc-playground",
       "mode": "manual"
+    },
+    {
+      "id": "bytebeat",
+      "title": "ByteBeat",
+      "description": "Music made from code in the ByteBeat workshop.",
+      "topic": "diab-hc-bytebeat",
+      "mode": "manual"
     }
   ]
 }

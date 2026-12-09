@@ -23,6 +23,7 @@ body:
         - Sprig
         - Boba Drops
         - Playground
+        - ByteBeat
     validations:
       required: true
   - type: textarea

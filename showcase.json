@@ -528,6 +528,30 @@
       "stl": "assets/models/video-game-cookie-cutter-e7aa01c7.stl",
       "url": "https://github.com/hackclub/bakebuild/blob/main/projects/video-game-cookie-cutter-e7aa01c7.stl",
       "coins": 8
+    },
+    {
+      "name": "burj-khalifa-cookie-cutter",
+      "title": "Burj Khalifa Cookie Cutter",
+      "author": "Viraj Chadha",
+      "github": "VirajSinghChadha",
+      "status": "approved",
+      "description": "A cookie cutter of the Burj Khalifa, the tallest tower in the world and a symbol of Dubai.",
+      "type": "cad",
+      "stl": "assets/models/burj-khalifa-cookie-cutter-e817b7e6.step",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/burj-khalifa-cookie-cutter-e817b7e6.step",
+      "coins": 8
+    },
+    {
+      "name": "pokemon-pikachu",
+      "title": "Pokemon Pikachu",
+      "author": "Viraj Chadha",
+      "github": "VirajSinghChadha",
+      "status": "approved",
+      "description": "A Pikachu cookie cutter for fans of the Pokémon games, trading cards and cartoons.",
+      "type": "cad",
+      "stl": "assets/models/pokemon-pikachu-bc682a81.step",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/pokemon-pikachu-bc682a81.step",
+      "coins": 8
     }
   ],
   "vibes": [
@@ -761,6 +785,27 @@
   ],
   "sprig": [
     {
+      "name": "pit-lane-panic",
+      "title": "Pit Lane Panic!",
+      "author": "Aditya Jain",
+      "github": "AdityaJainDXB",
+      "status": "pending",
+      "type": "game",
+      "description": "A mini F1-style racing game with simple sounds, maps and graphics.",
+      "url": "https://github.com/hackclub/sprig/pull/4580",
+      "demo": "https://sprig.hackclub.com/share/QtdRnUhKdbwhnXiAz7Wc"
+    },
+    {
+      "name": "dino-survival",
+      "title": "Dino Survival Arcade Game",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "type": "game",
+      "description": "Play as a dinosaur dodging falling meteorites.",
+      "url": "https://github.com/alaapkundu-jpg/Sprig-Dino-Survival-Arcade-Game-Javascript-Alaap",
+      "demo": "https://sprig.hackclub.com/share/waQIRQhQ7ODYknrsMhuJ"
+    },
+    {
       "name": "aseprig",
       "title": "Aseprig",
       "author": "Ansh Mittal",
@@ -829,6 +874,28 @@
       "type": "code",
       "description": "A desktop pet you can swing around whenever you're bored.",
       "url": "https://github.com/AURAnsh/Desktop-Kies"
+    }
+  ],
+  "bytebeat": [
+    {
+      "name": "digital-caroling",
+      "title": "Digital Caroling",
+      "author": "Ansh Mittal",
+      "github": "AURAnsh",
+      "status": "pending",
+      "type": "code",
+      "description": "A bytebeat tune inspired by Christmas songs and carol singing.",
+      "demo": "https://bytebeat.hackclub.com/editor/u1qdd3l40y"
+    },
+    {
+      "name": "chorded-melody",
+      "title": "Chorded Melody",
+      "author": "Aditya Jain",
+      "github": "AdityaJainDXB",
+      "status": "pending",
+      "type": "code",
+      "description": "Static, then a melody and a drum over a steady chord that carries the lead.",
+      "demo": "https://bytebeat.hackclub.com/editor/r1qedgocc1"
     }
   ]
 }
