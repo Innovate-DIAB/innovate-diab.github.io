@@ -11,7 +11,8 @@
     "youtubeUrl": "https://www.youtube.com/@InnovateDIAB",
     "signupExternalUrl": "https://forms.cloud.microsoft/r/8mtcDznam5",
     "signupUrl": "https://forms.cloud.microsoft/r/DDFd4ajd7E",
-    "logo": "assets/logo-full.png"
+    "logo": "assets/logo-full.png",
+    "discussionsUrl": "https://github.com/Innovate-DIAB/innovate-diab.github.io/discussions"
   },
   "leaderboardExclude": [
     "AdityaJainDXB",
