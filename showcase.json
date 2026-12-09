@@ -849,22 +849,24 @@
       "title": "BoxBox",
       "author": "Aditya Jain",
       "github": "AdityaJainDXB",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "A tiny F1 car that lives on your desktop, drives along your Dock, makes pit stops and gets radio calls from its race engineer.",
       "url": "https://github.com/AdityaJainDXB/boxbox",
-      "demo": "https://airman380.itch.io/boxbox"
+      "demo": "https://airman380.itch.io/boxbox",
+      "coins": 90
     },
     {
       "name": "desktop-billionaire",
       "title": "Desktop Billionaire",
       "author": "Ansh Mittal",
       "github": "AURAnsh",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "A morally questionable rich guy who walks around your desktop, survives falls with a balloon and hands out dubious business advice.",
       "url": "https://github.com/cobalt-makes-games/Desktop-Billionaire",
-      "demo": "https://cobalt-dev.itch.io/desktop-billionaire"
+      "demo": "https://cobalt-dev.itch.io/desktop-billionaire",
+      "coins": 80
     },
     {
       "name": "kies",
