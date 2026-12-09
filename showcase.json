@@ -684,7 +684,8 @@
       "status": "pending",
       "type": "code",
       "description": "A blue and green spiked shader that moves really fast.",
-      "demo": "https://shadergator.hackclub.com/editor/dEdxmWtOvV"
+      "demo": "https://shadergator.hackclub.com/editor/dEdxmWtOvV",
+      "url": "https://shadergator.hackclub.com/editor/dEdxmWtOvV"
     },
     {
       "name": "wave-simulation",
@@ -885,7 +886,8 @@
       "status": "pending",
       "type": "code",
       "description": "A bytebeat tune inspired by Christmas songs and carol singing.",
-      "demo": "https://bytebeat.hackclub.com/editor/u1qdd3l40y"
+      "demo": "https://bytebeat.hackclub.com/editor/u1qdd3l40y",
+      "url": "https://bytebeat.hackclub.com/editor/u1qdd3l40y"
     },
     {
       "name": "chorded-melody",
@@ -895,7 +897,8 @@
       "status": "pending",
       "type": "code",
       "description": "Static, then a melody and a drum over a steady chord that carries the lead.",
-      "demo": "https://bytebeat.hackclub.com/editor/r1qedgocc1"
+      "demo": "https://bytebeat.hackclub.com/editor/r1qedgocc1",
+      "url": "https://bytebeat.hackclub.com/editor/r1qedgocc1"
     }
   ]
 }
