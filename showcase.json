@@ -883,22 +883,24 @@
       "title": "Digital Caroling",
       "author": "Ansh Mittal",
       "github": "AURAnsh",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "A bytebeat tune inspired by Christmas songs and carol singing.",
       "demo": "https://bytebeat.hackclub.com/editor/u1qdd3l40y",
-      "url": "https://bytebeat.hackclub.com/editor/u1qdd3l40y"
+      "url": "https://bytebeat.hackclub.com/editor/u1qdd3l40y",
+      "coins": 30
     },
     {
       "name": "chorded-melody",
       "title": "Chorded Melody",
       "author": "Aditya Jain",
       "github": "AdityaJainDXB",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "Static, then a melody and a drum over a steady chord that carries the lead.",
       "demo": "https://bytebeat.hackclub.com/editor/r1qedgocc1",
-      "url": "https://bytebeat.hackclub.com/editor/r1qedgocc1"
+      "url": "https://bytebeat.hackclub.com/editor/r1qedgocc1",
+      "coins": 30
     }
   ]
 }
