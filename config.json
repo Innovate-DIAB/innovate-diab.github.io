@@ -88,5 +88,12 @@
       "topic": "diab-hc-bytebeat",
       "mode": "manual"
     }
+  ],
+  "innobitsBonus": [
+    {
+      "github": "AURAnsh",
+      "bits": 10,
+      "reason": "Bonus"
+    }
   ]
 }

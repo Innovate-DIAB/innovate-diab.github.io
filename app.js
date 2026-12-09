@@ -174,6 +174,12 @@ function innoBits() {
     e.projects.push((p.title || pretty(p.name)) + (isApproved(p) ? ` (+${bitsOf(p)})` : " (pending)"));
     people.set(key, e);
   }
+  for (const b of config.innobitsBonus || []) {
+    const e = people.get(String(b.github).toLowerCase());
+    if (!e) continue;
+    e.count += b.bits;
+    e.projects.push(`${b.reason || "Bonus"} (+${b.bits})`);
+  }
   const hidden = new Set((config.leaderboardExclude || []).map((x) => x.toLowerCase()));
   if (state.peek) for (const x of config.leaderboardPeek || []) hidden.delete(x.toLowerCase());
   return [...people.entries()].filter(([key]) => !hidden.has(key)).map(([, e]) => e).sort((x, y) => y.count - x.count || y.pending - x.pending || x.name.localeCompare(y.name));
