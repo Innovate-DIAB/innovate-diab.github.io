@@ -163,3 +163,5 @@ a:focus-visible, .btn:focus-visible, .chip:focus-visible { box-shadow: var(--hc-
 .card h3, .howto h3, .meet h2 { font-family: var(--hc-font-sans); font-weight: 700; }
 .viewer.no-model { display: grid; place-items: center; }
 .viewer.no-model img { height: 70%; width: auto; border-radius: 14px; opacity: .9; }
+
+.bits-note { font-size: .8rem; color: var(--muted); white-space: nowrap; }

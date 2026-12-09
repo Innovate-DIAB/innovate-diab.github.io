@@ -179,6 +179,7 @@ function innoBits() {
     if (!e) continue;
     e.count += b.bits;
     e.projects.push(`${b.reason || "Bonus"} (+${b.bits})`);
+    (e.notes ||= []).push(`${b.reason || "Bonus"} (+${b.bits})`);
   }
   const hidden = new Set((config.leaderboardExclude || []).map((x) => x.toLowerCase()));
   if (state.peek) for (const x of config.leaderboardPeek || []) hidden.delete(x.toLowerCase());
@@ -203,6 +204,7 @@ function innoBitsEl() {
         h("span", { class: "bits-rank", text: i + 1 }),
         e.github ? h("a", { href: `https://github.com/${e.github}`, target: "_blank", rel: "noopener" }, who) : h("span", { class: "bits-who" }, who),
         h("span", { class: "bits-right" },
+          e.notes && h("span", { class: "bits-note", text: "Bonus: " + e.notes.join(", ") }),
           e.pending > 0 && h("span", { class: "bits-pending", text: `${e.pending} pending approval` }),
           h("span", { class: "bits-count" + (e.count ? "" : " none"), text: `${e.count} InnoBit${e.count === 1 ? "" : "s"}` })));
     })));
