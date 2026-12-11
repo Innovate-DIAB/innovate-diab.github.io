@@ -673,6 +673,16 @@
       "noModel": true,
       "url": "https://www.printables.com/model/1932288-gaming-controller-keychain",
       "coins": 8
+    },
+    {
+      "name": "amazing-spiderman-keychain",
+      "title": "The Amazing Spiderman Keychain",
+      "author": "Aarya Bhandari",
+      "status": "pending",
+      "description": "A keychain inspired by the spider logo of The Amazing Spider-Man, with the ring hole already attached.",
+      "type": "cad",
+      "noModel": true,
+      "url": "https://www.printables.com/model/1951707-the-amazing-spiderman-keychain"
     }
   ],
   "shadergator": [
@@ -785,6 +795,17 @@
     }
   ],
   "sprig": [
+    {
+      "name": "dont-touch-red",
+      "title": "Don't Touch Red",
+      "author": "Aashvi Jain",
+      "github": "aashviJ10",
+      "status": "pending",
+      "type": "game",
+      "description": "Avoid the red tiles and reach the goal, collecting coins worth 10 points each along the way.",
+      "url": "https://github.com/hackclub/sprig/pull/4582",
+      "demo": "https://sprig.hackclub.com/share/tKUbaIZtvyStl3kb2IqF"
+    },
     {
       "name": "pit-lane-panic",
       "title": "Pit Lane Panic!",
@@ -903,6 +924,19 @@
       "demo": "https://bytebeat.hackclub.com/editor/r1qedgocc1",
       "url": "https://bytebeat.hackclub.com/editor/r1qedgocc1",
       "coins": 30
+    }
+  ],
+  "customcad": [
+    {
+      "name": "vase-holiday-style",
+      "title": "Vase Holiday Style",
+      "author": "Aditya Jain",
+      "github": "AdityaJainDXB",
+      "status": "pending",
+      "description": "A simple spiral vase with outer textures.",
+      "type": "cad",
+      "noModel": true,
+      "url": "https://www.printables.com/model/1949847-vase-20"
     }
   ]
 }

@@ -87,6 +87,13 @@
       "description": "Music made from code in the ByteBeat workshop.",
       "topic": "diab-hc-bytebeat",
       "mode": "manual"
+    },
+    {
+      "id": "customcad",
+      "title": "Custom CAD Workshop",
+      "description": "Models designed in the Custom CAD workshop.",
+      "topic": "diab-hc-customcad",
+      "mode": "manual"
     }
   ],
   "innobitsBonus": [

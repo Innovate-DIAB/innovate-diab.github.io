@@ -24,6 +24,7 @@ body:
         - Boba Drops
         - Playground
         - ByteBeat
+        - Custom CAD Workshop
     validations:
       required: true
   - type: textarea
