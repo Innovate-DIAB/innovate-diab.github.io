@@ -101,6 +101,11 @@
       "github": "AURAnsh",
       "bits": 10,
       "reason": "Does the demos"
+    },
+    {
+      "github": "Alaap Kundu",
+      "bits": 6.99,
+      "reason": "Made the Playground tutorial"
     }
   ]
 }

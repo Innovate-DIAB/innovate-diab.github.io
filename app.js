@@ -177,7 +177,7 @@ function innoBits() {
   for (const b of config.innobitsBonus || []) {
     const e = people.get(String(b.github).toLowerCase());
     if (!e) continue;
-    e.count += b.bits;
+    e.count = Math.round((e.count + b.bits) * 100) / 100;
     e.projects.push(`${b.reason || "Bonus"} (+${b.bits})`);
     (e.notes ||= []).push(`${b.reason || "Bonus"} (+${b.bits})`);
   }
