@@ -552,6 +552,60 @@
       "stl": "assets/models/pokemon-pikachu-bc682a81.step",
       "url": "https://github.com/hackclub/bakebuild/blob/main/projects/pokemon-pikachu-bc682a81.step",
       "coins": 8
+    },
+    {
+      "name": "optimus-prime-head-cookie-cutter",
+      "title": "Optimus Prime Head Cookie Cutter",
+      "author": "Rishaan Kumar Aggarwal",
+      "status": "approved",
+      "coins": 12,
+      "description": "An Optimus Prime head cookie cutter, built in Tinkercad.",
+      "type": "cad",
+      "stl": "assets/models/optimus-prime-head-13aeb2ae.step",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/optimus-prime-head-13aeb2ae.step"
+    },
+    {
+      "name": "anduril-cookie-cutter",
+      "title": "Flame of the West: Anduril",
+      "author": "Aarya Bhandari",
+      "status": "approved",
+      "coins": 12,
+      "description": "A cookie cutter inspired by Anduril, Aragorn's sword from The Lord of the Rings.",
+      "type": "cad",
+      "stl": "assets/models/flame-of-the-west-anduril-a6c1a488.step",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/flame-of-the-west-anduril-a6c1a488.step"
+    },
+    {
+      "name": "santa-claus-cookie-cutter",
+      "title": "Santa Claus Cookie Cutter",
+      "author": "Aarya Bhandari",
+      "status": "approved",
+      "coins": 12,
+      "description": "A Santa Claus shaped cookie cutter for Christmas.",
+      "type": "cad",
+      "stl": "assets/models/santa-clause-cookie-cutter-5c58299b.step",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/santa-clause-cookie-cutter-5c58299b.step"
+    },
+    {
+      "name": "bowser-cookie-cutter",
+      "title": "Bowser Cookie Cutter",
+      "author": "Aarya Bhandari",
+      "status": "approved",
+      "coins": 12,
+      "description": "A cookie cutter shaped like Bowser's head.",
+      "type": "cad",
+      "stl": "assets/models/bowser-super-cool-cookie-cutter-0f9f3556.step",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/bowser-super-cool-cookie-cutter-0f9f3556.step"
+    },
+    {
+      "name": "pawn-cookie-cutter",
+      "title": "Pawn Cookie Cutter",
+      "author": "Aarav Gupta",
+      "status": "pending",
+      "description": "A cookie cutter shaped like a chess pawn.",
+      "type": "cad",
+      "stl": "assets/models/pawn-cookie-cutter-ce27c6d3.stl",
+      "url": "https://github.com/hackclub/bakebuild/blob/main/projects/pawn-cookie-cutter-ce27c6d3.stl"
     }
   ],
   "vibes": [
@@ -612,6 +666,29 @@
       "description": "A simple HTML and CSS website giving students study tips to help them get higher grades.",
       "url": "https://github.com/alaapkundu-jpg/Hack-Club-Study-Nest-",
       "demo": "https://hack-club-study-nest.vercel.app/"
+    },
+    {
+      "name": "bahrain-3d-viewer",
+      "title": "Bahrain Circuit 3D View",
+      "author": "Arjun Chopra",
+      "github": "Arjunisc00l67",
+      "status": "approved",
+      "coins": 17,
+      "type": "website",
+      "description": "A 3D website model of the Bahrain International Circuit with zoom, pan and drive-a-lap.",
+      "url": "https://github.com/Arjunisc00l67/Bahrain-3d-viewer-website",
+      "demo": "https://arjunisc00l67.github.io/Bahrain-3d-viewer-website/"
+    },
+    {
+      "name": "meltwater",
+      "title": "Meltwater",
+      "author": "Rudrakshi Chaudhary",
+      "github": "rudrakshidiva1-source",
+      "status": "pending",
+      "type": "website",
+      "description": "An interactive website raising awareness about rising sea levels and melting ice.",
+      "url": "https://github.com/rudrakshidiva1-source/Meltwater",
+      "demo": "https://rudrakshidiva1-source.github.io/Meltwater/"
     }
   ],
   "fusering": [
@@ -656,11 +733,12 @@
       "title": "Optimus Prime Full-Body Keychain",
       "author": "Weiyi Han",
       "github": "weiyihan2015-maker",
-      "status": "pending",
+      "status": "approved",
       "description": "A flat-backed keychain of Optimus Prime in robot mode, with a built-in ring hole, designed in Onshape.",
       "type": "cad",
       "noModel": true,
-      "url": "https://cad.onshape.com/documents/97cccbfff161c96cfb63fde1/w/864a5247bfbaa20528267faf/e/39be86ea50ad2c8835f586f0"
+      "url": "https://www.printables.com/model/1940147-optimus-prime-full-body-keychain",
+      "coins": 8
     },
     {
       "name": "gaming-controller-keychain",
@@ -683,6 +761,16 @@
       "type": "cad",
       "noModel": true,
       "url": "https://www.printables.com/model/1951707-the-amazing-spiderman-keychain"
+    },
+    {
+      "name": "mountain-keychain",
+      "title": "Mountain Key Chain",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "description": "A snow-capped mountain souvenir keychain.",
+      "type": "cad",
+      "noModel": true,
+      "url": "https://www.printables.com/model/1948310-mountain-key-chain"
     }
   ],
   "shadergator": [
@@ -691,11 +779,12 @@
       "title": "Rapid Spikes",
       "author": "Aashvi Jain",
       "github": "aashviJ10",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "A blue and green spiked shader that moves really fast.",
       "demo": "https://shadergator.hackclub.com/editor/dEdxmWtOvV",
-      "url": "https://shadergator.hackclub.com/editor/dEdxmWtOvV"
+      "url": "https://shadergator.hackclub.com/editor/dEdxmWtOvV",
+      "coins": 4
     },
     {
       "name": "wave-simulation",
@@ -792,6 +881,18 @@
       "description": "A text-based horror adventure: escape a haunted mansion by answering questions and riddles, then pick weapons to beat the final boss.",
       "url": "https://github.com/alaapkundu-jpg/Haunted-Mansion-Folktale-Text-Based-Game-Alaap",
       "demo": "https://pyterm.hackclub.com/alaapkundu-jpg/Haunted-Mansion-Folktale-Text-Based-Game-Alaap"
+    },
+    {
+      "name": "neon-curfew",
+      "title": "Neon Curfew",
+      "author": "Aashvi Jain",
+      "github": "aashviJ10",
+      "status": "approved",
+      "coins": 20,
+      "type": "game",
+      "description": "A Python game where you are stuck in an arcade and solve puzzles to get out.",
+      "url": "https://github.com/aashviJ10/Neon-Curfew",
+      "demo": "https://pyterm.hackclub.com/aashviJ10/Neon-Curfew"
     }
   ],
   "sprig": [
@@ -857,11 +958,24 @@
       "title": "JustOneStep",
       "author": "Aashvi Jain",
       "github": "aashviJ10",
-      "status": "pending",
+      "status": "approved",
       "type": "website",
       "description": "An HTML website that helps people fight procrastination.",
       "url": "https://github.com/aashviJ10/JustOneStep",
-      "demo": "https://aashvij10.github.io/JustOneStep/"
+      "demo": "https://aashvij10.github.io/JustOneStep/",
+      "coins": 22
+    },
+    {
+      "name": "boba-drops-rudrakshi",
+      "title": "Boba Drops",
+      "author": "Rudrakshi Chaudhary",
+      "github": "rudrakshidiva1-source",
+      "status": "approved",
+      "coins": 15,
+      "type": "website",
+      "description": "A personal website about boba: facts, ingredients and a homemade recipe.",
+      "url": "https://github.com/rudrakshidiva1-source/Boba-drops-Rudrakshi",
+      "demo": "https://rudrakshidiva1-source.github.io/Boba-drops-Rudrakshi/"
     }
   ],
   "playground": [
@@ -898,6 +1012,16 @@
       "type": "code",
       "description": "A desktop pet you can swing around whenever you're bored.",
       "url": "https://github.com/AURAnsh/Desktop-Kies"
+    },
+    {
+      "name": "desktop-puppy",
+      "title": "Desktop Puppy",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "type": "code",
+      "description": "A puppy that lives on your desktop, wanders around and reacts to what you do.",
+      "url": "https://github.com/alaapkundu-jpg/Desktop-Puppy",
+      "demo": "https://alaapkundu-jpg.itch.io/desktop-puppy"
     }
   ],
   "bytebeat": [
@@ -924,6 +1048,29 @@
       "demo": "https://bytebeat.hackclub.com/editor/r1qedgocc1",
       "url": "https://bytebeat.hackclub.com/editor/r1qedgocc1",
       "coins": 30
+    },
+    {
+      "name": "moody-classic-song",
+      "title": "Moody Classic Song",
+      "author": "Salvador Lopes",
+      "github": "SalFluX99",
+      "status": "approved",
+      "coins": 30,
+      "type": "code",
+      "description": "A short, moody bytebeat loop with drums, chords and a minor-key melody, all from one formula.",
+      "url": "https://bytebeat.hackclub.com/editor/20o06bu4gw",
+      "demo": "https://bytebeat.hackclub.com/editor/20o06bu4gw"
+    },
+    {
+      "name": "dreamcore",
+      "title": "Dreamcore",
+      "author": "Rudrakshi Chaudhary",
+      "github": "rudrakshidiva1-source",
+      "status": "pending",
+      "type": "code",
+      "description": "A dreamy synth tune based on a guitar strumming pattern.",
+      "url": "https://bytebeat.hackclub.com/editor/acul0heecu",
+      "demo": "https://bytebeat.hackclub.com/editor/acul0heecu"
     }
   ],
   "customcad": [
@@ -937,6 +1084,38 @@
       "type": "cad",
       "noModel": true,
       "url": "https://www.printables.com/model/1949847-vase-20"
+    },
+    {
+      "name": "ghost-phone-stand",
+      "title": "Ghost Phone Stand",
+      "author": "Aashvi Jain",
+      "github": "aashviJ10",
+      "status": "pending",
+      "description": "A round ghost-faced phone stand with a sturdy base.",
+      "type": "cad",
+      "noModel": true,
+      "url": "https://www.printables.com/model/1957925-ghost-phone-stand"
+    },
+    {
+      "name": "desk-organiser",
+      "title": "Upgraded Desk Organiser",
+      "author": "Alaap Kundu",
+      "status": "pending",
+      "description": "A desk organiser with a phone stand and a slot for a charging cable.",
+      "type": "cad",
+      "noModel": true,
+      "url": "https://www.printables.com/model/1952202-upgraded-desk-organiser"
+    },
+    {
+      "name": "airbnbee",
+      "title": "AirBnBee",
+      "author": "Ansh Mittal",
+      "github": "AURAnsh",
+      "status": "pending",
+      "description": "A miniature bee hotel with insulation, a rain cover and a predator net, designed for FLL.",
+      "type": "cad",
+      "noModel": true,
+      "url": "https://www.printables.com/model/1951843-airbnbee"
     }
   ]
 }
