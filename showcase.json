@@ -1039,6 +1039,17 @@
       "description": "A puppy that lives on your desktop, wanders around and reacts to what you do.",
       "url": "https://github.com/alaapkundu-jpg/Desktop-Puppy",
       "demo": "https://alaapkundu-jpg.itch.io/desktop-puppy"
+    },
+    {
+      "name": "error-404",
+      "title": "eRROR-404",
+      "author": "Aashvi Jain",
+      "github": "aashviJ10",
+      "status": "pending",
+      "type": "code",
+      "description": "A virtual cat desktop pet that sits, jumps and walks around your screen.",
+      "url": "https://github.com/aashviJ10/eRROR-404",
+      "demo": "https://aashvij10.itch.io/error-404"
     }
   ],
   "bytebeat": [
@@ -1083,11 +1094,12 @@
       "title": "Dreamcore",
       "author": "Rudrakshi Chaudhary",
       "github": "rudrakshidiva1-source",
-      "status": "pending",
+      "status": "approved",
       "type": "code",
       "description": "A dreamy synth tune based on a guitar strumming pattern.",
       "url": "https://bytebeat.hackclub.com/editor/acul0heecu",
-      "demo": "https://bytebeat.hackclub.com/editor/acul0heecu"
+      "demo": "https://bytebeat.hackclub.com/editor/acul0heecu",
+      "coins": 60
     }
   ],
   "customcad": [
