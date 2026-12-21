@@ -82,6 +82,13 @@
       "mode": "manual"
     },
     {
+      "id": "granola",
+      "title": "Granola",
+      "description": "Games built in the Granola workshop.",
+      "topic": "diab-hc-granola",
+      "mode": "manual"
+    },
+    {
       "id": "bytebeat",
       "title": "ByteBeat",
       "description": "Music made from code in the ByteBeat workshop.",

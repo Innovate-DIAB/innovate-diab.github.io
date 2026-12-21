@@ -908,6 +908,18 @@
       "description": "A Python game where you are stuck in an arcade and solve puzzles to get out.",
       "url": "https://github.com/aashviJ10/Neon-Curfew",
       "demo": "https://pyterm.hackclub.com/aashviJ10/Neon-Curfew"
+    },
+    {
+      "name": "avengers-escape-doom",
+      "title": "Avengers: Escape Doom's Spaceship",
+      "author": "Rudrakshi Chaudhary",
+      "github": "rudrakshidiva1-source",
+      "status": "approved",
+      "type": "game",
+      "description": "Find 3 keys behind 3 doors to escape Doctor Doom's spaceship and save the Avengers.",
+      "url": "https://github.com/rudrakshidiva1-source/Avengers---escape-doom-based-off-folktale-",
+      "demo": "https://pyterm.hackclub.com/rudrakshidiva1-source/Avengers---escape-doom-based-off-folktale-",
+      "coins": 40
     }
   ],
   "sprig": [
@@ -1050,6 +1062,17 @@
       "description": "A virtual cat desktop pet that sits, jumps and walks around your screen.",
       "url": "https://github.com/aashviJ10/eRROR-404",
       "demo": "https://aashvij10.itch.io/error-404"
+    },
+    {
+      "name": "pet-batman",
+      "title": "Pet Batman",
+      "author": "Pratham Rupera",
+      "github": "theonlydesigner",
+      "status": "pending",
+      "type": "code",
+      "description": "A Batman desktop pet that moves around your screen, jumps, punches and throws a batarang.",
+      "url": "https://github.com/theonlydesigner/my_batman",
+      "demo": "https://thebatmanonly.itch.io/batman"
     }
   ],
   "bytebeat": [
@@ -1146,6 +1169,19 @@
       "type": "cad",
       "noModel": true,
       "url": "https://www.printables.com/model/1951843-airbnbee"
+    }
+  ],
+  "granola": [
+    {
+      "name": "brick-box-box",
+      "title": "Brick Box Box",
+      "author": "Aditya Jain",
+      "github": "AdityaJainDXB",
+      "status": "pending",
+      "type": "game",
+      "description": "An F1 inspired breakout game where the power ups and the theme are F1 inspired.",
+      "url": "https://github.com/Innovate-DIAB/Aditya-Granola-BoxBox",
+      "demo": "https://airman380.itch.io/brick-box-box"
     }
   ]
 }
