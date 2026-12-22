@@ -1177,11 +1177,12 @@
       "title": "Brick Box Box",
       "author": "Aditya Jain",
       "github": "AdityaJainDXB",
-      "status": "pending",
+      "status": "approved",
       "type": "game",
       "description": "An F1 inspired breakout game where the power ups and the theme are F1 inspired.",
       "url": "https://github.com/Innovate-DIAB/Aditya-Granola-BoxBox",
-      "demo": "https://airman380.itch.io/brick-box-box"
+      "demo": "https://airman380.itch.io/brick-box-box",
+      "coins": 92
     }
   ]
 }
